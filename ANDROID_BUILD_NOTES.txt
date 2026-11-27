@@ -1,0 +1,1 @@
+Android-only package. APK not precompiled in this environment. Use frontend/.github/workflows/android-apk.yml on GitHub Actions or the local build scripts.
